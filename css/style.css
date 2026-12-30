@@ -809,7 +809,7 @@ ul {
 .footer-brand p {
   font-size: 0.875rem;
   line-height: 1.65;
-  color: var(--tan);
+  color: #f5e6c8;
   margin-bottom: 20px;
 }
 
@@ -843,7 +843,7 @@ ul {
 .footer-col a,
 .footer-col span {
   font-size: 0.875rem;
-  color: var(--tan);
+  color: #f5e6c8;
   transition: color 0.2s;
 }
 
@@ -903,7 +903,8 @@ ul {
 }
 
 .footer-bottom-inner {
-  padding: 20px 0;
+  padding-top: 20px;
+  padding-bottom: 20px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -912,7 +913,7 @@ ul {
 
 .footer-bottom p {
   font-size: 0.75rem;
-  color: var(--muted);
+  color: #f5e6c8;
 }
 
 @media (min-width: 768px) {
@@ -1509,23 +1510,6 @@ ul {
   color: var(--muted);
 }
 
-.doc-card a {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  padding: 14px;
-  font-size: 0.75rem;
-  font-weight: 600;
-  border-top: 1px solid var(--border);
-  background: rgba(212, 130, 10, 0.1);
-  color: var(--gold);
-}
-
-.doc-card a:hover {
-  background: rgba(212, 130, 10, 0.2);
-}
-
 @media (min-width: 640px) {
   .doc-grid {
     grid-template-columns: repeat(3, 1fr);
@@ -1811,7 +1795,7 @@ ul {
   font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--muted);
+  color: var(--gold-soft);
   margin-bottom: 4px;
 }
 
